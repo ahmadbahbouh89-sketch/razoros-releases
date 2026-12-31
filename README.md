@@ -1,10 +1,10 @@
 # RazorOS
 
-**A free desktop operating system with its own kernel, made for Python developers and for everyday use, in English and Arabic.**
+**A free desktop operating system with its own kernel, made for Python developers and for everyday use, in 22 languages.**
 
 [**Download the newest version**](https://github.com/ahmadbahbouh89-sketch/razoros-releases/releases/latest) · [Report a problem](https://github.com/ahmadbahbouh89-sketch/razoros-releases/issues) · [العربية](#العربية)
 
-![Four RazorOS screens: the themes page, Thunderbolt Web Browser, the start menu and Falcon Mail](images/razoros-2.9.jpg)
+![Four RazorOS 3.6 screens: the desktop, Forge Code Editor, the language page and Wizard Converter](images/razoros-3.6.jpg)
 
 ## What is inside
 
@@ -13,9 +13,11 @@
 - **Bazaar App Store:** 25 free languages and tools, such as C++, Java, Node.js, Go and Rust
 - **Thunderbolt Web Browser:** tabs, bookmarks, private tabs and JavaScript
 - **Office and mail:** Quill Documents, Lattice Tables and Stage Presentations work with Word, Excel and PowerPoint files, and Falcon Mail holds several accounts
+- **Wizard Converter:** pictures, documents, video and sound into other formats. Video and sound need the free FFmpeg from Bazaar
 - **Flint AI Assistant:** online with your own key, or with models that run on your computer
 - **Rewind:** restore points and earlier versions of your files
-- **Your look:** 16 themes, each light and dark, and moving wallpapers
+- **22 languages, with their keyboards:** English, Arabic, French, Spanish, German, Portuguese, Italian, Turkish, Russian, Ukrainian, Polish, Dutch, Indonesian, Swedish, Danish, Norwegian, Czech, Slovak, Hungarian, Chinese (simplified), Japanese and Korean. Most translations were made by AI; the policy, terms and guide are in English and Arabic
+- **Your look:** 16 themes, each light and dark, 3D wallpapers, and 12 fonts or your own
 - **Private:** no RazorOS account, no advertising and no tracking
 
 ## What you need
@@ -27,7 +29,7 @@
 | USB stick | 1 GB or more. It will be erased. |
 | Internet | A cable with a common Intel or Realtek chip, a phone on its USB cable, or some USB Wi-Fi adapters |
 
-You can also try it in a virtual machine such as VirtualBox. Choose the type **Other, 64-bit**, with 2048 MB of memory.
+You can also try it in a virtual machine such as VirtualBox. Choose the type **Other/Unknown (64-bit)**, with 2048 MB of memory.
 
 ## Start from a USB stick
 
@@ -45,15 +47,26 @@ RazorOS runs from the stick, so nothing on your disks changes unless you set up 
 - **Setting up or installing on a disk erases that whole disk.** Never choose the disk that has Windows or your files.
 - RazorOS does not run Windows or Linux desktop programs.
 - Built-in Wi-Fi, 3D graphics, cameras and printers on a USB cable do not work yet.
-- Do not use the browser for banking or important passwords yet, because its engine does not have the newest security fixes.
+- Do not use the browser for banking or important passwords yet. Its engine gets security fixes only with a new version of RazorOS, so it can be behind other browsers.
 
 ## Updates
 
-Open **Settings > System > Update**. Every version is signed, and the earlier one is kept to go back to.
+Open **Settings > System > Update**. From version 3.5 on, only the parts that changed are downloaded; from 2.9 it is a full download. Every version is signed, and the earlier one is kept to go back to. Back up your files first.
 
 ## Help
 
 Open Volt Terminal, type `check` and take a photo of the result. Then describe what happened under [Issues](https://github.com/ahmadbahbouh89-sketch/razoros-releases/issues). Everyone can read it, so leave out private details.
+
+## Support RazorOS
+
+RazorOS is free. If you like it, you can help it grow. A donation is a gift: it buys nothing and cannot be taken back.
+
+- **TON wallet**, such as Tonkeeper. Send only TON, or USDT on the TON network; anything else is lost:
+
+  ```
+  UQDNZawPdX4SOpyJ29Hn2ecYPHKFqnR43Mw9zrsrKKqWHnlg
+  ```
+- **Western Union:** the details are in RazorOS, under **Donate** on the desktop
 
 ## Terms
 
@@ -65,7 +78,7 @@ RazorOS is free to use at home and at work, and you may share the unchanged file
 
 ## العربية
 
-**‏RazorOS نظام تشغيل مجاني لسطح المكتب بنواة خاصة به، صُنع لمطوّري بايثون وللاستخدام اليومي، بالعربية والإنجليزية.**
+**‏RazorOS نظام تشغيل مجاني لسطح المكتب بنواة خاصة به، صُنع لمطوّري بايثون وللاستخدام اليومي، بـ22 لغة منها العربية.**
 
 ### ماذا يحتوي
 
@@ -73,7 +86,10 @@ RazorOS is free to use at home and at work, and you may share the unchanged file
 - **أدوات المطورين:** ‏Git وGitHub وSSH وطرفية وأدوات شبكة وخادم محلي
 - **متجر Bazaar:** ‏25 لغة وأداة مجانية
 - **متصفح Thunderbolt** وبريد Falcon وتطبيقات مكتبية تفتح ملفات Word وExcel وPowerPoint
+- **‏Wizard Converter:** يحوّل الصور والمستندات والفيديو والصوت إلى صيغ أخرى. يحتاج الفيديو والصوت إلى FFmpeg المجاني من Bazaar
 - **المساعد الذكي Flint:** عبر الإنترنت بمفتاحك الخاص، أو بنماذج تعمل على حاسوبك
+- **‏22 لغة مع لوحات مفاتيحها:** معظم الترجمات بالذكاء الاصطناعي، والسياسة والشروط والدليل بالعربية والإنجليزية
+- **المظهر:** ‏16 سمة فاتحة وداكنة، وخلفيات ثلاثية الأبعاد، و12 خطًا أو خطك الخاص
 - **الخصوصية:** لا حساب لدى RazorOS، ولا إعلانات، ولا تتبع
 
 ### ما تحتاج إليه
@@ -92,6 +108,17 @@ RazorOS is free to use at home and at work, and you may share the unchanged file
 
 - اختُبر RazorOS غالبًا في أجهزة افتراضية، وقد لا يعرف بعض أجزاء حاسوبك بعد.
 - **التثبيت يمحو كامل القرص الذي تختاره.** لا تختر أبدًا القرص الذي عليه ويندوز أو ملفاتك.
-- لا تستخدم المتصفح للأعمال المصرفية أو لكلمات المرور المهمة بعد، لأن محركه لا يتضمن أحدث إصلاحات الأمان.
+- لا تستخدم المتصفح للأعمال المصرفية أو لكلمات المرور المهمة بعد، فمحركه لا يحصل على إصلاحات الأمان إلا مع إصدار جديد من RazorOS، وقد يتأخر عن المتصفحات الأخرى.
+
+### التحديث
+
+افتح **الإعدادات > النظام > التحديث**. ابتداءً من الإصدار 3.5 تُنزَّل الأجزاء التي تغيّرت فقط، أما من 2.9 فالتنزيل كامل. انسخ ملفاتك احتياطيًا أولًا.
+
+### ادعم RazorOS
+
+‏RazorOS مجاني، ويمكنك مساعدته على النمو. التبرع هدية: لا يشتري شيئًا ولا يُسترد.
+
+- **محفظة TON** مثل Tonkeeper. أرسل TON أو USDT على شبكة TON فقط، وأي شيء آخر يضيع. العنوان موجود أعلاه في قسم [Support RazorOS](#support-razoros).
+- **‏Western Union:** التفاصيل داخل RazorOS عند الضغط على **تبرّع** على سطح المكتب
 
 </div>
