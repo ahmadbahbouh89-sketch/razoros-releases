@@ -2,7 +2,7 @@
 
 **A free desktop operating system with its own kernel, made for Python developers and for everyday use, in 22 languages.**
 
-[**Download the newest version**](https://github.com/ahmadbahbouh89-sketch/razoros-releases/releases/latest) · [Report a problem](https://github.com/ahmadbahbouh89-sketch/razoros-releases/issues) · [العربية](#العربية)
+[**Download the newest version**](https://github.com/ahmadbahbouh89-sketch/razoros-releases/releases/latest) · [PDF guide](guides/RazorOS-Guide.pdf) · [Report a problem](https://github.com/ahmadbahbouh89-sketch/razoros-releases/issues) · [العربية](#العربية)
 
 ![Four RazorOS 3.6 screens: the desktop, Forge Code Editor, the language page and Wizard Converter](images/razoros-3.6.jpg)
 
@@ -33,7 +33,7 @@ You can also try it in a virtual machine such as VirtualBox. Choose the type **O
 
 ## Start from a USB stick
 
-1. Download the `.iso` file and the PDF guide from the [newest release](https://github.com/ahmadbahbouh89-sketch/razoros-releases/releases/latest).
+1. Download the `.iso` file from the [newest release](https://github.com/ahmadbahbouh89-sketch/razoros-releases/releases/latest), and read the [PDF guide](guides/RazorOS-Guide.pdf).
 2. Copy everything you need from the USB stick, because it will be erased.
 3. In Windows, open Rufus, choose the stick and the ISO, and press **Start**. When Rufus asks how to write it, choose **DD image**.
 4. If Windows encrypts your disk with BitLocker, save the recovery key first. Then turn **Secure Boot** off in the firmware settings.
@@ -99,7 +99,7 @@ RazorOS is free to use at home and at work, and you may share the unchanged file
 
 ### البدء
 
-1. نزّل ملف ISO ودليل PDF العربي من [أحدث إصدار](https://github.com/ahmadbahbouh89-sketch/razoros-releases/releases/latest).
+1. نزّل ملف ISO من [أحدث إصدار](https://github.com/ahmadbahbouh89-sketch/razoros-releases/releases/latest)، واقرأ [دليل PDF العربي](guides/RazorOS-Guide-Arabic.pdf).
 2. افتح Rufus في ويندوز، واختر ذاكرة USB وملف ISO، ثم اختر **DD image** عند السؤال.
 3. احفظ مفتاح استرداد BitLocker إن كان مفعّلًا، ثم أوقف Secure Boot.
 4. أعد التشغيل واختر ذاكرة USB من قائمة الإقلاع.
