@@ -4,20 +4,26 @@
 
 [**Download the newest version**](https://github.com/ahmadbahbouh89-sketch/razoros-releases/releases/latest) · [PDF guide](guides/RazorOS-Guide.pdf) · [Report a problem](https://github.com/ahmadbahbouh89-sketch/razoros-releases/issues) · [العربية](#العربية)
 
-![Four RazorOS 3.6 screens: the desktop, Forge Code Editor, the language page and Wizard Converter](images/razoros-3.6.jpg)
+![Four RazorOS 4.0 screens: the desktop, the Start menu, Reel Video Player and Almanac Calendar & Contacts](images/razoros-4.0.jpg)
 
 ## What is inside
 
-- **Python, ready offline:** Python 3.12 with NumPy, pandas and matplotlib, Forge Code Editor with a debugger, and Ember Python Notebooks
+- **Python, ready offline:** Python 3.12 with NumPy, pandas and matplotlib, Forge Code Editor with a debugger, and Ember Python Notebooks. New projects start in one click: a website, data, a game or a window app
 - **Developer tools:** Git and GitHub, SSH, a terminal, network tools, and a local server with Apache, PHP and MariaDB
 - **Bazaar App Store:** 25 free languages and tools, such as C++, Java, Node.js, Go and Rust
 - **Thunderbolt Web Browser:** tabs, bookmarks, private tabs and JavaScript
 - **Office and mail:** Quill Documents, Lattice Tables and Stage Presentations work with Word, Excel and PowerPoint files, and Falcon Mail holds several accounts
 - **Wizard Converter:** pictures, documents, video and sound into other formats. Video and sound need the free FFmpeg from Bazaar
+- **Reel Video Player and Cue Screen Recorder:** films with subtitles in two languages at once, and recordings of your screen with sound. Most video files need FFmpeg too
+- **Almanac Calendar & Contacts:** events, reminders and birthdays, and your Google or Outlook calendar for reading
+- **Beam Phone Link:** scan a QR code to send files and photos between your phone and computer, on your own network
+- **Periscope Remote Desktop:** see and control another computer that runs a VNC server. VNC is not encrypted
+- **Autopilot Automatic Tasks:** backups, cleaning, scripts and reminders on a schedule
+- **Shield Firewall and Guest mode:** choose which programs may use the internet, and lend your computer: what a guest did disappears at sign-out
 - **Flint AI Assistant:** online with your own key, or with models that run on your computer
 - **Rewind:** restore points and earlier versions of your files
 - **22 languages, with their keyboards:** English, Arabic, French, Spanish, German, Portuguese, Italian, Turkish, Russian, Ukrainian, Polish, Dutch, Indonesian, Swedish, Danish, Norwegian, Czech, Slovak, Hungarian, Chinese (simplified), Japanese and Korean. Most translations were made by AI; the policy, terms and guide are in English and Arabic
-- **Your look:** 16 themes, each light and dark, 3D wallpapers, and 12 fonts or your own
+- **Your look:** 16 themes, each light and dark, 12 new wallpapers, and 12 fonts or your own
 - **Private:** no RazorOS account, no advertising and no tracking
 
 ## What you need
@@ -29,7 +35,7 @@
 | USB stick | 1 GB or more. It will be erased. |
 | Internet | A cable with a common Intel or Realtek chip, a phone on its USB cable, or some USB Wi-Fi adapters |
 
-You can also try it in a virtual machine such as VirtualBox. Choose the type **Other/Unknown (64-bit)**, with 2048 MB of memory.
+You can also try it in a virtual machine such as VirtualBox. Choose the type **Other/Unknown (64-bit)**, with 4096 MB of memory and a virtual disk of 20 GB. From 4.0 on, you can press **Install** in **Settings > System > Storage**, then shut down and take the ISO out. For Beam Phone Link, set the network to **Bridged Adapter**.
 
 ## Start from a USB stick
 
@@ -52,6 +58,8 @@ RazorOS runs from the stick, so nothing on your disks changes unless you set up 
 ## Updates
 
 Open **Settings > System > Update**. From version 3.5 on, only the parts that changed are downloaded; from 2.9 it is a full download. Every version is signed, and the earlier one is kept to go back to. Back up your files first.
+
+If your virtual machine starts from the ISO file, attach the new ISO in place of the old one. Your files stay on the virtual disk. Do not set up, install on or format that disk again, because that erases it.
 
 ## Help
 
@@ -87,9 +95,15 @@ RazorOS is free to use at home and at work, and you may share the unchanged file
 - **متجر Bazaar:** ‏25 لغة وأداة مجانية
 - **متصفح Thunderbolt** وبريد Falcon وتطبيقات مكتبية تفتح ملفات Word وExcel وPowerPoint
 - **‏Wizard Converter:** يحوّل الصور والمستندات والفيديو والصوت إلى صيغ أخرى. يحتاج الفيديو والصوت إلى FFmpeg المجاني من Bazaar
+- **مشغّل الفيديو Reel ومسجّل الشاشة Cue:** أفلام بترجمتين معًا، وتسجيل الشاشة مع الصوت. تحتاج معظم ملفات الفيديو إلى FFmpeg أيضًا
+- **التقويم وجهات الاتصال Almanac:** مواعيد وتذكيرات وأعياد ميلاد، وتقويم Google أو Outlook للقراءة
+- **ربط الهاتف Beam:** امسح رمز QR وانقل الملفات والصور بين الهاتف والكمبيوتر داخل شبكتك
+- **سطح المكتب البعيد Periscope:** شاهد كمبيوترًا آخر عليه خادم VNC وتحكّم به. اتصال VNC غير مشفّر
+- **المهام التلقائية Autopilot:** نسخ احتياطي وتنظيف وبرامج وتذكيرات في مواعيدها
+- **الجدار الناري Shield ووضع الضيف:** اختر البرامج التي يُسمح لها بالإنترنت، وأعِر حاسوبك ويختفي ما فعله الضيف عند خروجه
 - **المساعد الذكي Flint:** عبر الإنترنت بمفتاحك الخاص، أو بنماذج تعمل على حاسوبك
 - **‏22 لغة مع لوحات مفاتيحها:** معظم الترجمات بالذكاء الاصطناعي، والسياسة والشروط والدليل بالعربية والإنجليزية
-- **المظهر:** ‏16 سمة فاتحة وداكنة، وخلفيات ثلاثية الأبعاد، و12 خطًا أو خطك الخاص
+- **المظهر:** ‏16 سمة فاتحة وداكنة، و12 خلفية جديدة، و12 خطًا أو خطك الخاص
 - **الخصوصية:** لا حساب لدى RazorOS، ولا إعلانات، ولا تتبع
 
 ### ما تحتاج إليه
@@ -113,6 +127,8 @@ RazorOS is free to use at home and at work, and you may share the unchanged file
 ### التحديث
 
 افتح **الإعدادات > النظام > التحديث**. ابتداءً من الإصدار 3.5 تُنزَّل الأجزاء التي تغيّرت فقط، أما من 2.9 فالتنزيل كامل. انسخ ملفاتك احتياطيًا أولًا.
+
+إذا كان جهازك الافتراضي يبدأ من ملف ISO، فضع ملف ISO الجديد مكان القديم. تبقى ملفاتك على القرص الافتراضي. لا تُعِد إعداد ذلك القرص أو التثبيت عليه أو تهيئته، لأن ذلك يمحوه.
 
 ### ادعم RazorOS
 
