@@ -4,7 +4,7 @@
 
 [**Download the newest version**](https://github.com/ahmadbahbouh89-sketch/razoros-releases/releases/latest) · [PDF guide](guides/RazorOS-Guide.pdf) · [Report a problem](https://github.com/ahmadbahbouh89-sketch/razoros-releases/issues) · [العربية](#العربية)
 
-![Four RazorOS 3.6 screens: the desktop, Forge Code Editor, the language page and Wizard Converter](images/razoros-3.6.jpg)
+![The RazorOS 4.0 desktop: Python code in Forge Code Editor, and the chart it drew in Prism Photo Viewer](images/razoros-4.0-desktop.png)
 
 ## What is inside
 
